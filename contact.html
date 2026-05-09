@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Core | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="logo">IRON <span>CORE</span></div>
+    <div id="digitalClock">00:00:00</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="classes.html">Classes</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+<section class="page-hero">
+    <div>
+        <span class="section-label">// Reach Out</span>
+        <h1 class="section-title">GET IN <span>TOUCH</span></h1>
+    </div>
+</section>
+<section class="container">
+    <div class="contact-layout">
+        <div class="contact-panel">
+            <h2>WE'RE <span>HERE</span> FOR YOU</h2>
+            <p class="sub">Questions about memberships or training? We'll reply within 24 hours.</p>
+            <ul class="info-list">
+                <li>
+                    <div class="info-icon-box">📍</div>
+                    <div><strong>Location</strong><br><span style="color:var(--ash);font-size:0.85rem">14 Steel District Ave, Floor 2</span></div>
+                </li>
+                <li>
+                    <div class="info-icon-box">📞</div>
+                    <div><strong>Phone</strong><br><span style="color:var(--ash);font-size:0.85rem">+1 (800) 467-6273</span></div>
+                </li>
+                <li>
+                    <div class="info-icon-box">✉️</div>
+                    <div><strong>Email</strong><br><span style="color:var(--ash);font-size:0.85rem">info@ironcoregym.com</span></div>
+                </li>
+            </ul>
+            <div style="margin-top:32px">
+                <div style="color:var(--ash);font-size:0.72rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:14px">Opening Hours</div>
+                <div class="hours-grid">
+                    <div class="hour-item"><strong>Mon – Fri</strong>5:00 AM – 11:00 PM</div>
+                    <div class="hour-item"><strong>Saturday</strong>6:00 AM – 9:00 PM</div>
+                    <div class="hour-item"><strong>Sunday</strong>7:00 AM – 7:00 PM</div>
+                    <div class="hour-item"><strong>Holidays</strong>8:00 AM – 5:00 PM</div>
+                </div>
+            </div>
+        </div>
+        <div class="contact-form-box">
+            <h2>SEND A <span>MESSAGE</span></h2>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="contactName">Full Name *</label>
+                    <input type="text" id="contactName" placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">Email *</label>
+                    <input type="email" id="contactEmail" placeholder="you@example.com">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <select id="contactSubject">
+                    <option value="" disabled selected>Select a topic...</option>
+                    <option>Membership Inquiry</option>
+                    <option>Class Information</option>
+                    <option>Personal Training</option>
+                    <option>Pricing</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="contactMessage">Message *</label>
+                <textarea id="contactMessage" placeholder="Tell us what you need..."></textarea>
+            </div>
+            <button class="send-btn" id="sendBtn">SEND MESSAGE</button>
+            <div class="success-toast" id="successToast">
+                ✅ Message sent! We'll be in touch within 24 hours.
+            </div>
+        </div>
+    </div>
+</section>
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <div class="logo">IRON <span>CORE</span></div>
+            <p>We build bodies, habits, and mindsets. Join the Iron Core family today.</p>
+        </div>
+        <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="classes.html">Classes</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h5>Contact</h5>
+            <ul>
+                <li><a href="#">info@ironcoregym.com</a></li>
+                <li><a href="#">+1 (800) 467-6273</a></li>
+                <li><a href="#">14 Steel District Ave</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 Iron Core Gym. All rights reserved.</span>
+        <span>Built with 💪 by the Iron Core Team</span>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

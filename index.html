@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Core | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="logo">IRON <span>CORE</span></div>
+    <div id="digitalClock">00:00:00</div>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="classes.html">Classes</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>UNLEASH YOUR <span>STRENGTH</span></h1>
+            <p>Professional training. Elite results. Real community.</p>
+            <div class="hero-btns">
+                <a href="pricing.html" class="btn btn-primary">Join Now</a>
+                <a href="classes.html" class="btn btn-outline">View Classes</a>
+            </div>
+        </div>
+    </section>
+    <div class="stats-bar">
+        <div class="stat-item"><div class="stat-number">1,200+</div><div class="stat-label">Active Members</div></div>
+        <div class="stat-item"><div class="stat-number">20+</div><div class="stat-label">Expert Trainers</div></div>
+        <div class="stat-item"><div class="stat-number">15+</div><div class="stat-label">Class Types</div></div>
+        <div class="stat-item"><div class="stat-number">7</div><div class="stat-label">Days a Week</div></div>
+    </div>
+    <section class="container">
+        <div class="section-header">
+            <span class="section-label">// Tools</span>
+            <h2 class="section-title">TRACK YOUR <span>PROGRESS</span></h2>
+            <p class="section-sub">Use our BMI calculator to understand your current health status.</p>
+        </div>
+        <div class="bmi-card">
+            <h3>BMI Health Calculator</h3>
+            <p>Enter your weight and height to calculate your Body Mass Index instantly.</p>
+            <div class="input-row">
+                <input type="number" id="weight" placeholder="Weight (kg)" min="1">
+                <input type="number" id="height" placeholder="Height (cm)" min="1">
+                <button id="calcBtn">Calculate BMI</button>
+            </div>
+            <div class="gauge-container"><div id="bmiBar"></div></div>
+            <div id="bmiResult"></div>
+        </div>
+        <div class="info-card">
+            <h3>What is BMI?</h3>
+            <p>BMI (Body Mass Index) is a number calculated from your weight and height to indicate if you're in a healthy weight range.</p>
+            <div class="bmi-categories">
+                <div class="cat-item"><span>Underweight</span>&lt; 18.5</div>
+                <div class="cat-item"><span>Healthy</span>18.5 – 24.9</div>
+                <div class="cat-item"><span>Overweight</span>25 – 29.9</div>
+                <div class="cat-item"><span>Obese</span>&gt; 30</div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <div class="logo">IRON <span>CORE</span></div>
+            <p>We build bodies, habits, and mindsets. Join the Iron Core family and transform your life.</p>
+        </div>
+        <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="classes.html">Classes</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h5>Contact</h5>
+            <ul>
+                <li><a href="#">info@ironcoregym.com</a></li>
+                <li><a href="#">+1 (800) 467-6273</a></li>
+                <li><a href="#">14 Steel District Ave</a></li>
+                <li><a href="#">Mon–Sun: 5am – 11pm</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 Iron Core Gym. All rights reserved.</span>
+        <span>Built with 💪 by the Iron Core Team</span>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
