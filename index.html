@@ -9,13 +9,14 @@
 </head>
 <body>
 <header>
-    <div class="logo">IRON <span>CORE</span></div>
+    <a href="index.html" class="logo-link"><div class="logo">IRON <span>CORE</span></div></a>
     <div id="digitalClock">00:00:00</div>
     <nav>
         <a href="index.html" class="active">Home</a>
         <a href="classes.html">Classes</a>
         <a href="trainers.html">Trainers</a>
         <a href="pricing.html">Pricing</a>
+        <a href="workout.html">Workout</a>
         <a href="contact.html">Contact</a>
     </nav>
 </header>
@@ -40,18 +41,37 @@
         <div class="section-header">
             <span class="section-label">// Tools</span>
             <h2 class="section-title">TRACK YOUR <span>PROGRESS</span></h2>
-            <p class="section-sub">Use our BMI calculator to understand your current health status.</p>
+            <p class="section-sub">Use our BMI & Nutrition calculator to understand your health status and daily nutrition needs.</p>
         </div>
         <div class="bmi-card">
-            <h3>BMI Health Calculator</h3>
-            <p>Enter your weight and height to calculate your Body Mass Index instantly.</p>
+            <h3>BMI & Nutrition Calculator</h3>
+            <p>Enter your details to calculate your BMI, daily protein & carbs needs, and recommended meal plan.</p>
             <div class="input-row">
                 <input type="number" id="weight" placeholder="Weight (kg)" min="1">
                 <input type="number" id="height" placeholder="Height (cm)" min="1">
-                <button id="calcBtn">Calculate BMI</button>
+            </div>
+            <div class="input-row">
+                <input type="number" id="age" placeholder="Age (years)" min="10" max="100">
+                <select id="gender">
+                    <option value="" disabled selected>Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+                <select id="activity">
+                    <option value="" disabled selected>Activity Level</option>
+                    <option value="1.2">Sedentary (little/no exercise)</option>
+                    <option value="1.375">Light (1-3 days/week)</option>
+                    <option value="1.55">Moderate (3-5 days/week)</option>
+                    <option value="1.725">Active (6-7 days/week)</option>
+                    <option value="1.9">Very Active (2x/day)</option>
+                </select>
+            </div>
+            <div class="input-row">
+                <button id="calcBtn">Calculate All</button>
             </div>
             <div class="gauge-container"><div id="bmiBar"></div></div>
             <div id="bmiResult"></div>
+            <div id="nutritionResult" class="nutrition-result"></div>
         </div>
         <div class="info-card">
             <h3>What is BMI?</h3>
@@ -64,11 +84,33 @@
             </div>
         </div>
     </section>
+
+    <!-- PROGRESS TRACKER -->
+    <section class="container">
+        <div class="section-header">
+            <span class="section-label">// Your Journey</span>
+            <h2 class="section-title">WEIGHT <span>TRACKER</span></h2>
+            <p class="section-sub">Log your weight over time and visualize your progress. Data is saved in your browser.</p>
+        </div>
+        <div class="bmi-card">
+            <h3>📈 Log Your Weight</h3>
+            <p>Track your body weight daily or weekly to see your transformation journey.</p>
+            <div class="input-row">
+                <input type="number" id="trackerWeight" placeholder="Weight (kg)" min="20" max="300" step="0.1">
+                <input type="date" id="trackerDate">
+                <button id="logWeightBtn">Log Weight</button>
+            </div>
+            <div class="progress-chart-wrap">
+                <canvas id="progressChart" width="1080" height="350"></canvas>
+            </div>
+            <div id="progressHistory" class="progress-history"></div>
+        </div>
+    </section>
 </main>
 <footer>
     <div class="footer-grid">
         <div class="footer-brand">
-            <div class="logo">IRON <span>CORE</span></div>
+            <a href="index.html" class="logo-link"><div class="logo">IRON <span>CORE</span></div></a>
             <p>We build bodies, habits, and mindsets. Join the Iron Core family and transform your life.</p>
         </div>
         <div class="footer-col">
@@ -78,6 +120,7 @@
                 <li><a href="classes.html">Classes</a></li>
                 <li><a href="trainers.html">Trainers</a></li>
                 <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="workout.html">Workout</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>

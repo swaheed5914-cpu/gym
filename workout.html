@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Core | Workout Plan Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <a href="index.html" class="logo-link"><div class="logo">IRON <span>CORE</span></div></a>
+    <div id="digitalClock">00:00:00</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="classes.html">Classes</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="workout.html" class="active">Workout</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div>
+        <span class="section-label">// Build Your Plan</span>
+        <h1 class="section-title">WORKOUT <span>GENERATOR</span></h1>
+    </div>
+</section>
+
+<section class="container">
+    <div class="section-header" style="text-align:center">
+        <span class="section-label">// Select Target</span>
+        <h2 class="section-title">PICK YOUR <span>MUSCLE GROUP</span></h2>
+        <p class="section-sub">Choose a muscle group below to generate a complete workout plan with exercises, sets, and reps.</p>
+    </div>
+
+    <div class="muscle-selector">
+        <button class="muscle-btn" data-muscle="chest">🏋️ Chest</button>
+        <button class="muscle-btn" data-muscle="back">💪 Back</button>
+        <button class="muscle-btn" data-muscle="shoulders">🔝 Shoulders</button>
+        <button class="muscle-btn" data-muscle="legs">🦵 Legs</button>
+        <button class="muscle-btn" data-muscle="arms">💪 Arms</button>
+        <button class="muscle-btn" data-muscle="core">🎯 Core</button>
+        <button class="muscle-btn" data-muscle="fullbody">⚡ Full Body</button>
+    </div>
+
+    <div id="selectedMuscle" class="selected-muscle-title"></div>
+    <div id="workoutPlan" class="workout-grid"></div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <a href="index.html" class="logo-link"><div class="logo">IRON <span>CORE</span></div></a>
+            <p>We build bodies, habits, and mindsets. Join the Iron Core family today.</p>
+        </div>
+        <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="classes.html">Classes</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="workout.html">Workout</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h5>Contact</h5>
+            <ul>
+                <li><a href="#">info@ironcoregym.com</a></li>
+                <li><a href="#">+1 (800) 467-6273</a></li>
+                <li><a href="#">14 Steel District Ave</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 Iron Core Gym. All rights reserved.</span>
+        <span>Built with 💪 by the Iron Core Team</span>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
